@@ -1,0 +1,27 @@
+name: gift_player_kit_example
+description: Demonstrates how to use the gift_player_kit plugin.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.8.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # 依赖本地的父级包
+  gift_player:
+    path: ../
+  
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/gift/

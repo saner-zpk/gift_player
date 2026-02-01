@@ -1,0 +1,24 @@
+# Build artifacts
+build/
+example/build/
+.dart_tool/
+example/.dart_tool/
+
+# IDE files
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+.DS_Store
+
+# CocoaPods
+example/ios/Pods/
+example/macos/Pods/
+example/ios/.symlinks/
+example/macos/.symlinks/
+example/ios/Flutter/Flutter.framework/
+example/macos/Flutter/Flutter.framework/
+
+# Other
+pubspec.lock
